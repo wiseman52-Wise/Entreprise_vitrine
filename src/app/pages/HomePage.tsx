@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { ArrowRight, Code, Smartphone, Brain, Zap, Users, Rocket } from "lucide-react";
+import { ArrowRight, Code, Smartphone, Brain, Zap, Users, Rocket, Network, Laptop, Palette, Megaphone } from "lucide-react";
 
 export function HomePage() {
   const services = [
@@ -14,22 +14,22 @@ export function HomePage() {
       description: "Applications mobiles natives et multiplateformes",
     },
     {
-      icon: <Brain size={32} />,
+      icon: <Network size={32} />,
       title: "Conceptions des réseaux ",
       description: "Conception des réseaux des bureaux et des domiciles",
     },
     {
-      icon: <Brain size={32} />,
+      icon: <Laptop size={32} />,
       title: "Formation en Informatique de base(Word, Excel) ",
       description: "Former les étudiants/professionnels dans les outils informatiques de base. ",
     },
     {
-      icon: <Brain size={32} />,
+      icon: <Palette size={32} />,
       title: "Création des Logos, Visuels et Flyer ",
       description: "Créer des visuels attrayants pour les réseaux sociaux, les sites web et les supports imprimés. ",
     },
     {
-      icon: <Brain size={32} />,
+      icon: <Megaphone size={32} />,
       title: "Gestion des pages Facebook, Instagramme, Tiktok, Youtube ",
       description: "Accroitre la visibilité et l'engagement de votre entreprise sur les réseaux sociaux. ",
     },

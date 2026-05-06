@@ -63,7 +63,7 @@ export function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Téléphone</h3>
-                    <p className="text-gray-600">+33 1 23 45 67 89</p>
+                    <p className="text-gray-600">+224 620 99 67 03/ +224 625 75 27 35</p>
                     <p className="text-gray-600">Lun-Ven 9h à 18h</p>
                   </div>
                 </div>
@@ -74,8 +74,8 @@ export function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">Localisation</h3>
-                    <p className="text-gray-600">123 Rue de la Tech</p>
-                    <p className="text-gray-600">75001 Paris, France</p>
+                    <p className="text-gray-600"> Dixinn, Gamal</p>
+                    <p className="text-gray-600">Conakry , Guinée</p>
                   </div>
                 </div>
               </div>

@@ -8,7 +8,7 @@ export function ProjectsPage() {
     {
       title: "Wallan la technologie qui veille sur vous",
       description: "Application Mobile d'aide aux personnes atteintes des maladies croniques comme: le rhumatisme, l'épilepsie et l'asthme",
-      image: "",
+      image: "src/assets/images/logo.jpeg",
       status: "En développement",
       category: "mobile + bracelet connecte",
       technologies: ["Flutter", "PostgreSQL", "TensorFlow Lite"],
@@ -122,8 +122,8 @@ export function ProjectsPage() {
                 key={cat.value}
                 onClick={() => setFilter(cat.value)}
                 className={`px-6 py-3 rounded-lg transition-all ${filter === cat.value
-                    ? "bg-sky-600 text-white shadow-lg"
-                    : "bg-sky-50/40 text-sky-500 hover:bg-sky-100"
+                  ? "bg-sky-600 text-white shadow-lg"
+                  : "bg-sky-50/40 text-sky-500 hover:bg-sky-100"
                   }`}
               >
                 {cat.label}

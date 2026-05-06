@@ -1,11 +1,11 @@
-import { Code, Smartphone, Brain, Database, Cloud, Shield, Palette, Zap, LineChart } from "lucide-react";
+import { Code, Smartphone, Brain, Database, Cloud, Shield, Palette, Zap, LineChart, Network, Globe, Laptop, Facebook, Megaphone } from "lucide-react";
 
 export function ServicesPage() {
   const services = [
     {
       icon: <Code size={40} />,
       title: "Développement Web",
-      description: "Applications web personnalisées construites avec des frameworks modernes comme React, Next.js et Vue. Nous créons des solutions réactives, rapides et évolutives.",
+      description: "Applications web personnalisées construites avec des frameworks modernes.Nous créons des solutions réactives, rapides et évolutives.",
       features: ["Design responsive", "Applications web progressives", "Solutions e-commerce", "Intégration CMS"],
     },
     {
@@ -15,46 +15,46 @@ export function ServicesPage() {
       features: ["Développement iOS", "Développement Android", "Applications multiplateformes", "Déploiement sur les stores"],
     },
     {
-      icon: <Brain size={40} />,
-      title: "IA et apprentissage automatique",
-      description: "Solutions intelligentes alimentées par l'intelligence artificielle et les algorithmes d'apprentissage automatique pour automatiser et optimiser vos processus.",
-      features: ["Traitement du langage naturel", "Vision par ordinateur", "Analyse prédictive", "Développement de chatbots"],
-    },
-    {
       icon: <Database size={40} />,
-      title: "Développement Backend",
-      description: "Systèmes backend robustes et évolutifs avec API RESTful, GraphQL et architecture microservices.",
-      features: ["Développement d'API", "Conception de bases de données", "Architecture serveur", "Intégration de systèmes"],
+      title: "Conception des bases de données ",
+      description: "Conception et optimisation de bases de données robustes, sécurisées et évolutives adaptées aux besoins de vos applications.",
+      features: ["Modélisation et architecture des données sur mesure", "Conception de bases relationnelles performantes (SQL)", "Optimisation des performances", "Sécurisation et gestion des accès aux données"],
     },
     {
-      icon: <Cloud size={40} />,
-      title: "Solutions Cloud",
-      description: "Configuration et gestion d'infrastructure cloud sur AWS, Google Cloud et Azure pour des applications évolutives et fiables.",
-      features: ["Migration cloud", "Services DevOps", "Pipeline CI/CD", "Infrastructure as Code"],
-    },
-    {
-      icon: <Shield size={40} />,
-      title: "Cybersécurité",
-      description: "Audits de sécurité, évaluations de vulnérabilité et mise en œuvre des meilleures pratiques pour protéger vos applications.",
-      features: ["Audits de sécurité", "Tests d'intrusion", "Chiffrement des données", "Solutions de conformité"],
+      icon: <Network size={40} />,
+      title: "Conception des reseaux LAN",
+      description: "Conception et mise en place de réseaux locaux sécurisés et performants",
+      features: ["Architecture de réseaux LAN sur mesure", "Configuration des équipements (switchs, routeurs)", "Sécurisation du réseau et gestion des accès", "Maintenance et supervision du réseau"],
     },
     {
       icon: <Palette size={40} />,
-      title: "Design UI/UX",
-      description: "Interfaces utilisateur belles et intuitives conçues pour offrir des expériences utilisateur exceptionnelles sur tous les appareils.",
-      features: ["Recherche utilisateur", "Wireframing", "Prototypage", "Design systems"],
+      title: "Création des logos et cartes d'evenements",
+      description: "Création des visuels attrayants pour les réseaux sociaux, les sites web et les supports imprimés.",
+      features: ["Design de logos sur mesure", "Cartes d'invitation", "Identité visuelle événementielle", "Supports imprimables et digitaux"],
     },
     {
-      icon: <Zap size={40} />,
-      title: "Optimisation des performances",
-      description: "Accélérez vos applications avec des audits de performance, l'optimisation du code et la mise en œuvre des meilleures pratiques.",
-      features: ["Optimisation de la vitesse", "Refactoring de code", "Amélioration SEO", "Réduction du temps de chargement"],
+      icon: <Globe size={40} />,
+      title: "Procedure Campus France",
+      description: "Accompagnement complet dans les démarches Campus France pour les études en France, de la création du dossier jusqu’à l’obtention du visa étudiant.",
+      features: ["Création et optimisation du dossier Campus France", "Conseils et préparation aux entretiens", "Assistance pour les entretiens Campus France", "Aide à la préparation du visa étudiant"],
+    },
+    {
+      icon: <Laptop size={40} />,
+      title: "Formation en informatique de base",
+      description: " Former les eleves,étudiants et professionnels dans les outils informatiques de base.",
+      features: ["Initiation à Microsoft Word", " Initiation à Microsoft Excel", " Initiation à Microsoft PowerPoint", "Utilisation des outils bureautiques essentiels"],
+    },
+    {
+      icon: <Megaphone size={40} />,
+      title: "Gestion des pages Facebook",
+      description: "Gestion et optimisation de vos pages Facebook pour améliorer votre visibilité, votre engagement et votre présence en ligne.",
+      features: ["Création et optimisation de la page", "Publication de contenus réguliers", "Gestion des commentaires et messages", "Analyse des performances et statistiques"],
     },
     {
       icon: <LineChart size={40} />,
-      title: "Analyses et insights",
-      description: "Solutions d'analyse de données pour vous aider à comprendre le comportement des utilisateurs et à prendre des décisions basées sur les données.",
-      features: ["Tableaux de bord personnalisés", "Analyse utilisateur", "Tests A/B", "Outils de reporting"],
+      title: "Installation des logicielles",
+      description: "Installation, configuration et mise à jour de logiciels essentiels pour assurer un environnement de travail performant et sécurisé.",
+      features: ["Installation de logiciels bureautiques et professionnels", "Configuration et activation des outils", "Mises à jour et maintenance", "Optimisation des performances système"],
     },
   ];
 

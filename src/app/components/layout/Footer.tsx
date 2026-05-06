@@ -74,7 +74,7 @@ export function Footer() {
             <h4 className="font-semibold text-gray-900 mb-4">Contact</h4>
             <div className="flex flex-col gap-2 text-gray-600">
               <p>hello@techstartup.com</p>
-              <p>+33 1 23 45 67 89</p>
+              <p>+224 620 99 67 03/ +224 625 75 27 35</p>
               <Link to="/contact" className="text-sky-600 hover:text-sky-500 transition-colors">
                 Contactez-nous →
               </Link>
